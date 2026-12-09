@@ -1,0 +1,10 @@
+Как запустить локально
+
+VS Code:
+1. Откройте папку online-shopping в VS Code
+2. Установите расширение Live Server
+3. ПКМ по index.html - Open with Live Server
+
+Для регистрации
+Имя: Алексей Тестовый
+Email: studenttest@gmail.com
