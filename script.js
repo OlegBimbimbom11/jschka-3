@@ -876,7 +876,7 @@ function handleCheckoutSubmit(event) {
   refreshCart();
   refreshAccount();
   setCheckoutMessage("Заказ №" + order.id + " на " + formatPrice(order.total) +
-    ". Заказ создан.", false, false);
+    ". Учебный заказ создан. Оплата не выполнялась.", false, false);
 }
 
 //История заказов
